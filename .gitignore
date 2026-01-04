@@ -1,0 +1,12 @@
+# Dataset directories (large files)
+data/
+outputs/
+
+# Model weights and embeddings
+*.h5
+*.npy
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+
